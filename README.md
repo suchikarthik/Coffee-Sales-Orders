@@ -9,3 +9,13 @@ I started by exploring the Excel workbook to understand its structure and availa
 The workbook contains seven worksheets, including Dashboard, TotalSales, CountryBarChart, Top5Customers, orders, customers, and products.
 The main orders sheet contains 1,000 transaction-line records and 16 columns. It includes order dates, customer details, product information, coffee types, roast types, quantities, unit prices, and sales values.
 The transaction data covers January 2019 to August 2022.
+# Business questions(KPIs)
+After understanding the dataset, I identified the main business questions:
+•	How much revenue does the business generate?
+•	Which coffee type performs best?
+•	Which country contributes the most sales?
+•	Who are the top five customers?
+•	Which months and years have higher sales?
+•	Which roast type is more popular?
+•	How do loyalty card customers contribute to sales?
+
