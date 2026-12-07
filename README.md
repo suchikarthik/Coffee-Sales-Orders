@@ -1,4 +1,4 @@
-#COFFEE SALES ANALYSIS(Interactive Dashboard crating MS EXCEL)
+# COFFEE SALES ANALYSIS(Interactive Dashboard crating MS EXCEL)
 ## Project introduction
 Imagine a coffee retail business that sells different coffee products across multiple countries. The management wants to understand its sales performance, customer purchasing behaviour, and product demand.
 However, the business has thousands of transaction details stored in Excel. Looking at individual records does not easily reveal which products are performing well, which markets generate more revenue, or which customers contribute the most sales.
